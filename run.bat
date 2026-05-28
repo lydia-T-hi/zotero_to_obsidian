@@ -1,0 +1,13 @@
+@echo off
+echo [Zotero-Obsidian] 가상환경 확인 중...
+
+if not exist ".venv" (
+    echo 가상환경 생성 중...
+    python -m venv .venv
+)
+
+echo 패키지 설치 중...
+.venv\Scripts\pip install -q -r requirements.txt
+
+echo 앱 실행 중...
+.venv\Scripts\streamlit run app.py

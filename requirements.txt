@@ -1,0 +1,5 @@
+streamlit>=1.35.0
+pyzotero>=1.5.18
+openai>=1.30.0
+requests>=2.31.0
+pymupdf>=1.24.0

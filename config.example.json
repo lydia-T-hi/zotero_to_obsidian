@@ -1,0 +1,9 @@
+{
+  "zotero_api_key": "여기에_Zotero_API_Key_입력",
+  "zotero_library_id": "여기에_Zotero_Library_ID_입력",
+  "zotero_library_type": "user",
+  "openai_api_key": "sk-proj-...",
+  "openai_model": "gpt-4o",
+  "obsidian_vault": "C:/Users/YourName/Documents/MyVault",
+  "obsidian_subfolder": "Papers"
+}
