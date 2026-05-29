@@ -77,8 +77,9 @@ source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-브라우저에서 `http://localhost:8501` 이 자동으로 열립니다.
+* run.bat 실행하고 가상환경 설치 하느라 시간이 좀 걸립니다.
+* 브라우저에서 `http://localhost:8501` 이 자동으로 열립니다.
+* (열리지 않을떄, 터미널 창으로 가보면 Streamlit 사용을 위해 email 입력 대기 중일 수도 있음)
 
 ---
 
