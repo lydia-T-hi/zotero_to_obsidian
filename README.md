@@ -20,6 +20,10 @@ Zotero에 저장된 논문을 불러와 AI로 분석·요약하고, Obsidian에 
 
 ## 사전 준비 사항
 
+### 0. Git 설치(이미 설치 되어 있으면 건너뛰기)
+[Git](https://git-scm.com/)
+(각자 OS에 맞춰 설치)
+
 ### 1. Python 3.10 이상
 
 [python.org](https://www.python.org/downloads/) 에서 설치합니다.
@@ -58,7 +62,10 @@ cd zotero_to_obsidian
 # run.bat 실행 (가상환경 생성 + 패키지 설치 + 앱 시작 자동 처리)
 run.bat
 ```
-
+* Git이 설치 되어 있는데도, clone이 안되면 시스템> 환경변수에서 Path 설정 확인 후 안되어 있으면
+* '환경 변수’로 들어가서 ‘시스템 변수’의 ‘Path’에 Git의 설치 경로(C:\Program Files\Git\bin과 C:\Program Files\Git\cmd)를 추가
+* 추가해도 되지 않으면 리부팅
+  
 ### macOS / Linux
 
 ```bash
